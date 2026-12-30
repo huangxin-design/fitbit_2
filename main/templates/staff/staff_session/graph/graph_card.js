@@ -513,7 +513,7 @@ updateGraph: function updateGraph(){
     app.drawAxis("graph_id", 
                  0, app.session.parameter_set.graph_y_max, 1,
                  1, app.session.parameter_set.parameter_set_periods_order.length, app.session.parameter_set.parameter_set_periods_order.length/7,
-                 "Median of Rolling Average AZM", "Day");
+                 "Average AZM", "Day");
 
     app.drawZoneMinuteAxis("graph_id", 0, app.session.parameter_set.graph_y_max,
                            1,  app.session.parameter_set.parameter_set_periods_order.length);
